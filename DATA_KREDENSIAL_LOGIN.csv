@@ -1,0 +1,14 @@
+User Type,NIM/NIDN/NIP,Name,Email,Username,Role,Login Status,Dashboard Redirect
+Mahasiswa,2021001,Andi Saputra,mahasiswa1umri@gmail.com,2021001,student,Ready,Dashboard Bimbingan
+Mahasiswa,2021002,Budi Setiawan,mahasiswa2umri@gmail.com,2021002,student,Ready,Dashboard Bimbingan
+Mahasiswa,2021003,Citra Dewi,mahasiswa3umri@gmail.com,2021003,student,Ready,Dashboard Bimbingan
+Mahasiswa,2021004,Dian Pratiwi,mahasiswa4umri@gmail.com,2021004,student,Ready,Dashboard Bimbingan
+Mahasiswa,2021005,Eko Nugroho,mahasiswa5umri@gmail.com,2021005,student,Ready,Dashboard Bimbingan
+Dosen,0002020202,Prof. Siti Nurhaliza,dosen2umri@gmail.com,prof.sitinurhaliza0002020202,lecturer,Ready,Jadwal Bimbingan
+Dosen,0001010101,Dr. Ahmad Rahman,dosen1umri@gmail.com,dr.ahmadrahman0001010101,lecturer,Ready,Jadwal Bimbingan
+Dosen,0003030303,Dr. Budi Santoso,dosen3umri@gmail.com,dr.budisantoso0003030303,lecturer,Ready,Jadwal Bimbingan
+Dosen,0005050505,Dr. Rudi Hartono,dosen5umri@gmail.com,dr.rudihartono0005050505,lecturer,Ready,Jadwal Bimbingan
+Dosen,0004040404,Prof. Maya Sari,dosen4umri@gmail.com,prof.mayasari0004040404,lecturer,Ready,Jadwal Bimbingan
+Dosen,-,Diko Ganzz,ppp@gmail.com,dikoganzz1234567890,lecturer,Ready,Jadwal Bimbingan
+Kajur,-,Dr. Kaprodi Informatika,kaprodiumri@gmail.com,kajurdr.kaprodiinformatika,HoD,Ready,Aktivitas Bimbingan
+Admin,-,Administrator,adminumri@gmail.com,adminadministrator,admin,Ready,Dashboard Utama

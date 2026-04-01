@@ -1,0 +1,171 @@
+{
+  "system": {
+    "name": "Sistem Informasi Bimbingan Skripsi UMRI",
+    "institution": "Universitas Muhammadiyah Riau",
+    "department": "Teknik Informatika",
+    "version": "1.0",
+    "date_generated": "2025-01-24",
+    "total_users": 13
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "Andi Saputra",
+      "nim": "2021001",
+      "email": "mahasiswa1umri@gmail.com",
+      "username": "2021001",
+      "password": "password",
+      "role": "student",
+      "role_display": "Student (Mahasiswa)"
+    },
+    {
+      "id": 2,
+      "name": "Budi Setiawan",
+      "nim": "2021002",
+      "email": "mahasiswa2umri@gmail.com",
+      "username": "2021002",
+      "password": "password",
+      "role": "student",
+      "role_display": "Student (Mahasiswa)"
+    },
+    {
+      "id": 3,
+      "name": "Citra Dewi",
+      "nim": "2021003",
+      "email": "mahasiswa3umri@gmail.com",
+      "username": "2021003",
+      "password": "password",
+      "role": "student",
+      "role_display": "Student (Mahasiswa)"
+    },
+    {
+      "id": 4,
+      "name": "Dian Pratiwi",
+      "nim": "2021004",
+      "email": "mahasiswa4umri@gmail.com",
+      "username": "2021004",
+      "password": "password",
+      "role": "student",
+      "role_display": "Student (Mahasiswa)"
+    },
+    {
+      "id": 5,
+      "name": "Eko Nugroho",
+      "nim": "2021005",
+      "email": "mahasiswa5umri@gmail.com",
+      "username": "2021005",
+      "password": "password",
+      "role": "student",
+      "role_display": "Student (Mahasiswa)"
+    },
+    {
+      "id": 6,
+      "name": "Dr. Ahmad Rahman",
+      "nidn": "0001010101",
+      "nip": "198001012010011001",
+      "email": "dosen1umri@gmail.com",
+      "username": "dr.ahmadrahman0001010101",
+      "password": "password",
+      "role": "lecturer",
+      "role_display": "Lecturer (Dosen)"
+    },
+    {
+      "id": 7,
+      "name": "Prof. Siti Nurhaliza",
+      "nidn": "0002020202",
+      "nip": "198002022010012002",
+      "email": "dosen2umri@gmail.com",
+      "username": "prof.sitinurhaliza0002020202",
+      "password": "password",
+      "role": "lecturer",
+      "role_display": "Lecturer (Dosen)"
+    },
+    {
+      "id": 8,
+      "name": "Dr. Budi Santoso",
+      "nidn": "0003030303",
+      "nip": "198003032010013003",
+      "email": "dosen3umri@gmail.com",
+      "username": "dr.budisantoso0003030303",
+      "password": "password",
+      "role": "lecturer",
+      "role_display": "Lecturer (Dosen)"
+    },
+    {
+      "id": 9,
+      "name": "Prof. Maya Sari",
+      "nidn": "0004040404",
+      "nip": "198004042010014004",
+      "email": "dosen4umri@gmail.com",
+      "username": "prof.mayasari0004040404",
+      "password": "password",
+      "role": "lecturer",
+      "role_display": "Lecturer (Dosen)"
+    },
+    {
+      "id": 10,
+      "name": "Dr. Rudi Hartono",
+      "nidn": "0005050505",
+      "nip": "198005052010015005",
+      "email": "dosen5umri@gmail.com",
+      "username": "dr.rudihartono0005050505",
+      "password": "password",
+      "role": "lecturer",
+      "role_display": "Lecturer (Dosen)"
+    },
+    {
+      "id": 11,
+      "name": "Diko Ganzz",
+      "email": "ppp@gmail.com",
+      "username": "dikoganzz1234567890",
+      "password": "password",
+      "role": "lecturer",
+      "role_display": "Lecturer (Dosen)"
+    },
+    {
+      "id": 12,
+      "name": "Dr. Kaprodi Informatika",
+      "email": "kaprodiumri@gmail.com",
+      "username": "kajurdr.kaprodiinformatika",
+      "password": "password",
+      "role": "HoD",
+      "role_display": "HoD (Head of Department / Kajur)"
+    },
+    {
+      "id": 13,
+      "name": "Administrator",
+      "email": "adminumri@gmail.com",
+      "username": "adminadministrator",
+      "password": "password",
+      "role": "admin",
+      "role_display": "Admin"
+    }
+  ],
+  "statistics": {
+    "total_users": 13,
+    "students": 5,
+    "lecturers": 6,
+    "head_of_department": 1,
+    "administrators": 1
+  },
+  "authentication": {
+    "method": "Username-based",
+    "identifier_field": "username",
+    "password_field": "password",
+    "password_hashing": "Bcrypt",
+    "login_url": "/login"
+  },
+  "security_notes": [
+    "Password sama untuk semua user (password)",
+    "WAJIB ganti password sebelum production",
+    "Setiap user harus punya password yang unik dan aman",
+    "Password di-hash dengan Bcrypt di database",
+    "Email field digunakan untuk komunikasi, bukan untuk login"
+  ],
+  "dashboard_redirects": {
+    "admin": "/dashboard",
+    "lecturer": "/dashboard/atur-jadwal-bimbingan",
+    "student": "/dashboard/bimbingan",
+    "HoD": "/dashboard/aktivitas-bimbingan"
+  }
+}

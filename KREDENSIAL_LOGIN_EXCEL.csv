@@ -1,0 +1,14 @@
+No.,Nama Lengkap,NIM/NIDN/NIP,Email,Username,Password,Role,Status
+1,Andi Saputra,2021001,mahasiswa1umri@gmail.com,2021001,password,Student (Mahasiswa),Active
+2,Budi Setiawan,2021002,mahasiswa2umri@gmail.com,2021002,password,Student (Mahasiswa),Active
+3,Citra Dewi,2021003,mahasiswa3umri@gmail.com,2021003,password,Student (Mahasiswa),Active
+4,Dian Pratiwi,2021004,mahasiswa4umri@gmail.com,2021004,password,Student (Mahasiswa),Active
+5,Eko Nugroho,2021005,mahasiswa5umri@gmail.com,2021005,password,Student (Mahasiswa),Active
+6,Dr. Ahmad Rahman,0001010101,dosen1umri@gmail.com,dr.ahmadrahman0001010101,password,Lecturer (Dosen),Active
+7,Prof. Siti Nurhaliza,0002020202,dosen2umri@gmail.com,prof.sitinurhaliza0002020202,password,Lecturer (Dosen),Active
+8,Dr. Budi Santoso,0003030303,dosen3umri@gmail.com,dr.budisantoso0003030303,password,Lecturer (Dosen),Active
+9,Prof. Maya Sari,0004040404,dosen4umri@gmail.com,prof.mayasari0004040404,password,Lecturer (Dosen),Active
+10,Dr. Rudi Hartono,0005050505,dosen5umri@gmail.com,dr.rudihartono0005050505,password,Lecturer (Dosen),Active
+11,Diko Ganzz,-,ppp@gmail.com,dikoganzz1234567890,password,Lecturer (Dosen),Active
+12,Dr. Kaprodi Informatika,-,kaprodiumri@gmail.com,kajurdr.kaprodiinformatika,password,HoD (Kajur),Active
+13,Administrator,-,adminumri@gmail.com,adminadministrator,password,Admin,Active

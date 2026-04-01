@@ -1,0 +1,7 @@
+$lecturers = App\Models\User::where('role', 'lecturer')->get();
+echo "Total lecturers: " . $lecturers->count() . "\n";
+foreach ($lecturers->take(15) as $lec) {
+    echo "  • " . $lec->name . " (ID: " . $lec->id . ")\n";
+}
+
+exit;
